@@ -1,5 +1,4 @@
 - infinite approvals
 - increase / decrease allowance
 - permit
-
-- include Maple specifics
+- include other MPL specific quirks?
