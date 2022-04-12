@@ -1,4 +1,4 @@
-The `RevenueDistributionToken` contract (commonly referred to as `RDT`) is Maple's implementation of the Tokenized Vault Standard, which is described in [EIP-4626](https://eips.ethereum.org/EIPS/eip-4626). It features a linear revenue issuance mechanism, intended to distribute protocol revenue to users that have staked their MPL tokens.
+The RevenueDistributionToken contract (commonly referred to as RDT) is Maple's implementation of the Tokenized Vault Standard, which is described in [EIP-4626](https://eips.ethereum.org/EIPS/eip-4626). It features a linear revenue issuance mechanism, intended to distribute protocol revenue to users that have staked their MPL tokens.
 
 The linear revenue issuance mechanism solves the issue of stakers entering and exiting at favorable times when large discrete revenue distributions are expected, getting an unfair portion of the revenue earned. This issuance mechanism accrues value continuously over time instead, so that this exploit vector is no longer possible.
 
