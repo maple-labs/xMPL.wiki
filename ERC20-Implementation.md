@@ -1,4 +1,4 @@
-The `xMPL` contract inherits a lot of it's basic functionality from an implementation of the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) standard which can be found [here](https://github.com/maple-labs/erc20).  
+The RDT contract inherits a lot of it's basic functionality from Maple's implementation of the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) standard which can be found [here](https://github.com/maple-labs/erc20).  
 This implementation has additional functionalities which are described below.
 
 ### Increase/Decrease Allowance
