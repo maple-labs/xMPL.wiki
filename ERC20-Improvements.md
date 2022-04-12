@@ -1,4 +1,0 @@
-- infinite approvals
-- increase / decrease allowance
-- permit
-- include other MPL specific quirks?
