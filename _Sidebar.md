@@ -1,3 +1,3 @@
-- [ERC-20 Implementation](https://github.com/maple-labs/xMPL/wiki/ERC20-Implementation)
 - [Revenue Distribution Token](https://github.com/maple-labs/xMPL/wiki/Revenue-Distribution-Token)
+- [ERC-20 Implementation](https://github.com/maple-labs/xMPL/wiki/ERC20-Implementation)
 - [MPL Migration](https://github.com/maple-labs/xMPL/wiki/MPL-Migration)
