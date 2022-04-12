@@ -7,7 +7,7 @@ The code and and an example on how the mechanism works can be found [here](https
 Implementing the standard also allows the contract to conform to a new set of tokens that are used to represent shares of an underlying asset, commonly seen in yield optimization vaults, and in Maple's case, interest and/or revenue bearing tokens. Implementing the standard will improve RDT's composability within DeFi and make it easier for projects and developers familiar with the standard to integrate with RDT.
 
 ### Ownership
-Only the owner of the contract (presumably the Maple treasury) is permitted to distribute protocol revenue. This is because the vesting algorithm is time-sensitive, and using very large periods of time when issuing new revenue can cause the vesting schedule to become diluted.
+Only the owner of the contract (the Maple DAO or Treasury) is permitted to distribute protocol revenue. This is because the vesting algorithm is time-sensitive, and using very large periods of time when issuing new revenue can cause the vesting schedule to become diluted.
 The owner can also be changed to a different address in case this is needed, and this is performed through a 2-way handshake using the `setPendingOwner()` and `acceptOwnership()` functions.
 
 ### Gasless Deposits
