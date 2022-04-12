@@ -7,10 +7,29 @@ xMPL inherits it's core functionality from Maple's Revenue Distribution Token (r
 - [RDT](https://github.com/maple-labs/xMPL/wiki/Revenue-Distribution-Token)
 - [ERC-20](https://github.com/maple-labs/xMPL/wiki/ERC20-Implementation)
 
-## MPL Migration
-
 Additionally, xMPL supports migration of its underlying MPL token, which means that staking rewards can be upgraded seamlessly to a newer version of the MPL token. You can learn more about the migration process here:
 - [MPL Migration](https://github.com/maple-labs/xMPL/wiki/MPL-Migration)
+
+## ERC-20 Implementation
+
+The xMPL contract inherits a lot of it's basic functionality from Maple's implementation of the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) standard which can be found [here](https://github.com/maple-labs/erc20).  
+This implementation has additional functionalities which are described below.
+
+### Increase/Decrease Allowance
+- Allows updating spending allowances through the use of `increaseAllowance()` and `decreaseAllowance()` functions.  
+  These are included as a defense against an [exploit](https://docs.google.com/document/d/1YLPtQxZu1UAvO9cZ1O2RPXBbT0mooh4DYKjA_jp-RLM/edit#heading=h.m9fhqynw2xvt) inherent to the ERC-20 standard.
+
+### Infinite Approvals
+- Allows an `owner` to approve a `spender` for an arbitrary amount of tokens.  
+  This type of approval can be set by using the largest integer (`type(uint256).max`) as the approval `amount`.
+
+### Permit
+- The `permit()` function enables gasless approvals, which can reduce the amount of transactions required when interacting with contracts.  
+  This is implemented in accordance with [EIP-2612](https://eips.ethereum.org/EIPS/eip-2612).
+
+**NOTE: This implementation does not perform any `address(0)` checks when transferring tokens.**
+
+## MPL Migration
 
 In the future there may be a need to create a new version of the MPL token contract, and allow bearers of the old token to migrate to the new one. In order to make this process smoother, the xMPL contract comes equipped with a migration mechanism that allows the underlying staking asset to be replaced with another one. This effectively allows the protocol to update the version of the MPL token that is being distributed as a reward to stakers, without the users having to perform the change explicitly on their own.
 
