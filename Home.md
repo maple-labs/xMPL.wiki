@@ -7,5 +7,5 @@ xMPL inherits it's core functionality from Maple's Revenue Distribution Token (r
 - [RDT](https://github.com/maple-labs/xMPL/wiki/Revenue-Distribution-Token)
 - [ERC-20](https://github.com/maple-labs/xMPL/wiki/ERC20-Implementation)
 
-Additionally, xMPL supports migration of its underlying MPL token, which means that protocol revenue can be upgraded seamlessly to a newer version of the MPL token. You can learn more about the migration process here:
+Additionally, xMPL supports migration of its underlying MPL token, which means that staking rewards can be upgraded seamlessly to a newer version of the MPL token. You can learn more about the migration process here:
 - [MPL Migration](https://github.com/maple-labs/xMPL/wiki/MPL-Migration)
