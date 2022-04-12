@@ -1,5 +1,5 @@
 The `xMPL` contract inherits most of it's basic functionality from an implementation of the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) standard which can be found [here](https://github.com/maple-labs/erc20).  
-This implementation has additional functionalites which are described below.
+This implementation has additional functionalities which are described below.
 
 ### Increase/Decrease Allowance
 - Allows updating spending allowances through the use of `increaseAllowance()` and `decreaseAllowance()` functions.  
