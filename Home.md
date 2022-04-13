@@ -65,7 +65,7 @@ The RDT contract inherits a lot of it's basic functionality from Maple's impleme
 
 ## MPL Migration
 
-In the future there may be a need to create a new version of the MPL token contract, and allow bearers of the old token to migrate to the new one. In order to make this process smoother, the xMPL contract comes equipped with a migration mechanism that allows the underlying staking asset to be replaced with another one. This effectively allows the protocol to update the version of the MPL token that is being distributed as a reward to stakers, without the users having to perform the change explicitly on their own.
+In the future there may be a need to create a new version of the MPL token contract, and allow bearers of the old token to migrate to the new one. In order to make this process smoother, the xMPL contract comes equipped with a migration mechanism that allows the underlying staking asset to be replaced with another one. This effectively allows the protocol to update the version of the MPL token that is being distributed as a reward to stakers, without the users having to perform the migration explicitly on their own.
 
 More information on this migration mechanism can be found [here](https://github.com/maple-labs/xMPL) and [here](https://github.com/maple-labs/mpl-migration).
 
