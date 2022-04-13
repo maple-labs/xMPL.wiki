@@ -35,7 +35,7 @@ Implementing the standard also allows the contract to conform to a new set of to
 
 The `updateVestingSchedule()` function is used to initiate the distribution of MPL rewards. Once it is called all currently unaccounted MPL that is located in the RDT contract will start to vest over an arbitrary amount of time to all stakers, proportional to their equity.
 
-Due to the fact that protocol revenue can be distributed many times, and over long vesting periods, it is possible that there are multiple vesting schedules which are being issued at any given point of time. Additionally, these vesting schedules may overlap with one another which adds complexity to estimating the effective vesting rate as a function of elapsed time (in other words, it is gas inefficient).
+Due to the fact that protocol revenue can be distributed many times, and over long vesting periods, it is possible that there are multiple vesting schedules which are being issued at any given point in time. Additionally, these vesting schedules may overlap with one another which adds complexity to estimating the effective vesting rate as a function of elapsed time (in other words, it is gas inefficient).
 
 This is where the concept of an issuance rate is used: the `issuanceRate` state variable is the aggregation of all currently active vesting schedules. It is denominated as the amount of units of MPL that are being vested per second to all stakers.
 
