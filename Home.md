@@ -8,7 +8,7 @@ The main source of revenue for the protocol comes from the collection of establi
 The establishment fees are split between the Maple treasury and the Pool Delegate that issued the loan. The establishment fee is currently `1%` of the loan principal, and is split `2:1` between the treasury and the pool delegate. The fees collected by the treasury can then be used to issue MPL buybacks, which can be distributed to all xMPL holders using the following mechanism:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/44272939/163193631-9ac75b59-4e75-49e2-a758-f0c82909eb1c.svg" height="800" />
+  <img src="https://user-images.githubusercontent.com/44272939/163193631-9ac75b59-4e75-49e2-a758-f0c82909eb1c.svg" height="700" />
 </p>
 
 xMPL implements the [ERC-4626 Tokenized Vault Standard](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-4626.md) and inherits its core functionality from Maple's [Revenue Distribution Token](https://github.com/maple-labs/revenue-distribution-token) (referred to as RDT), which in turn inherits Maple's custom implementation of the [ERC-20](https://github.com/maple-labs/erc20) standard. You can check out more info on both of these contracts below.
