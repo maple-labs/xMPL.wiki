@@ -48,7 +48,7 @@ The first revenue deposit is performed at `t0`, scheduled to vest until `t2` (Pe
 The second revenue deposit is performed at `t1`, scheduled to vest until `t3` (Period 2, or P2), depicted by the orange arrow. On this deposit, the balance change of the contract is depicted by the purple arrow. Note that this deposit was made during P1. The projected amount that would have been vested in P1 is shown by the dotted green arrow. In order to calculate the new issuance formula, the `totalAssets` are calculated at `t1`, which function as the y-intercept of the issuance function. The issuance rate (`IR2` in the diagram) is set to `(depositAmount2 + unvestedAmount) / (t3 - t1)`.
 
 ### Ownership
-Only the owner of the contract (the Maple DAO or Treasury) is permitted to distribute protocol revenue. This is because the vesting algorithm is time-sensitive, and using very large vesting periods when issuing new revenue can cause the vesting schedule to become diluted.
+Only the owner of the contract (the Maple DAO or Governor) is permitted to distribute protocol revenue. This is because the vesting algorithm is time-sensitive, and using very large vesting periods when issuing new revenue can cause the vesting schedule to become too diluted.
 The owner can also be changed to a different address, and this is performed through a 2-way handshake using the `setPendingOwner()` and `acceptOwnership()` functions.
 
 ### Gasless Deposits
@@ -56,7 +56,7 @@ When depositing assets into the contract, the `depositWithPermit()` and `mintWit
 
 ### ERC-20 Implementation
 
-The RDT contract inherits a lot of it's basic functionality from Maple's implementation of the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) standard which can be found [here](https://github.com/maple-labs/erc20). This implementation has additional functionalities related to approvals of transfers:
+The RDT contract inherits a lot of it's basic functionality from Maple's implementation of the [ERC-20](https://eips.ethereum.org/EIPS/eip-20) standard which can be found [here](https://github.com/maple-labs/erc20). This implementation has additional functionalities related to approvals of token transfers:
 - Safe Approvals: Allows updating spending allowances through the use of `increaseAllowance()` and `decreaseAllowance()` functions. These are included as a defense against an [exploit](https://docs.google.com/document/d/1YLPtQxZu1UAvO9cZ1O2RPXBbT0mooh4DYKjA_jp-RLM/edit#heading=h.m9fhqynw2xvt) inherent to the ERC-20 standard.
 - Infinite Approvals: Allows an `owner` to approve a `spender` for an arbitrary amount of tokens. This type of approval can be set by using the largest integer (`type(uint256).max`) as the approval `amount`.
 - Gasless Approvals: The `permit()` function enables gasless approvals, which can reduce the amount of transactions required when interacting with contracts. This is implemented in accordance with EIP-2612.
