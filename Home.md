@@ -23,8 +23,6 @@ The main functions used by the standard (`assets` refers to the underlying asset
 - `convertToShares()` / `convertToAssets()` - Converts `assets` into `shares` and vice versa.
 - `totalAssets()` - Calculates the total amount of `assets` currently stored in the vault.
 
-NOTE: 
-
 ## Revenue Distribution Token
 
 The RevenueDistributionToken contract (referred to as RDT) is Maple's implementation of the Tokenized Vault Standard. It features a linear revenue issuance mechanism, intended to distribute protocol revenue to users that have staked their MPL tokens. The code can be found [here](https://github.com/maple-labs/revenue-distribution-token).
