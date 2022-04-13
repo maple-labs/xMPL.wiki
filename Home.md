@@ -5,7 +5,7 @@ Users which hold MPL can stake it in order to receive xMPL, and can receive thei
 
 The main source of revenue for the protocol comes from the collection of establishment fees. Establishment fees are paid by borrowers as an additional cost of using the Maple platform. They are paid continuously by the borrower over the lifespan of any loan issued on the platform, on top of the regular payments of interest and principal.
 
-The establishment fees are split between the Maple treasury and the pool delegate that issued the loan. The establishment fee is currently 1% of the loan principal, and is split 2:1 between the treasury and the pool delegate. The fees collected by the treasury can then be used to issue MPL buybacks, which can be distributed to all xMPL holders as described in the mechanism below
+The establishment fees are split between the Maple treasury and the pool delegate that issued the loan. The establishment fee is currently 1% of the loan principal, and is split `2:1` between the treasury and the pool delegate. The fees collected by the treasury can then be used to issue MPL buybacks, which can be distributed to all xMPL holders as described in the mechanism below
 
 ![image](https://user-images.githubusercontent.com/15525237/163078780-f62462e4-6d60-44ad-a1ac-e3c0a70b08dc.png)
 
