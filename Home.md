@@ -7,7 +7,7 @@ The main source of revenue for the protocol is currently generated from the coll
 
 The process of how protocol revenues are distributed is shown below.
 
-- TODO
+![image](https://user-images.githubusercontent.com/15525237/163078780-f62462e4-6d60-44ad-a1ac-e3c0a70b08dc.png)
 
 xMPL implements the ERC-4626 Tokenized Vault Standard and inherits it's core functionality from Maple's Revenue Distribution Token (referred to as RDT), which in turn inherits Maple's custom implementation of the ERC-20 standard. You can check out more info on both of these contracts below.
 
